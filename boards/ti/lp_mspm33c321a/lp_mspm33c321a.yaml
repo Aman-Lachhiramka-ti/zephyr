@@ -7,7 +7,9 @@ toolchain:
 ram: 256
 flash: 1024
 supported:
+  - gpio
   - hwinfo
+  - i2s
   - watchdog
   - rtc
 vendor: ti
